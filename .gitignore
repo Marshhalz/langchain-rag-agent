@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# secrets
+.env
+
+# generated index (rebuild from docs/)
+faiss_index/
+
+# user-supplied docs (the repo only ships .gitkeep)
+docs/*
+!docs/.gitkeep
+
+# editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# notebooks
+.ipynb_checkpoints/
+*.ipynb
